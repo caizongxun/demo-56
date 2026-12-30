@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="butcher">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Courses & Skill Tracks — Mortar &amp; Peel Culinary School</title>
+  <script>
+(function(){
+  try {
+    var t = localStorage.getItem('mp_theme');
+    if (t === 'butcher' || t === 'castiron' || t === 'ceramic') {
+      document.documentElement.setAttribute('data-theme', t);
+    }
+  } catch (e) {}
+})();
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,600;0,700;1,500&family=Anonymous+Pro:wght@400;700&family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="kitchen-ribbon">
+  <div class="container kitchen-ribbon-inner">
+    <span>MORTAR &amp; PEEL TEACHING KITCHEN · 418 ALDER ST, PORTLAND</span>
+    <span>SMALL-BENCH HANDS-ON CLASSES · MAX 10 COOKS PER SESSION</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-mark" href="index.html">
+      <span class="brand-crest" aria-hidden="true">M&amp;P</span>
+      <span class="brand-text">
+        <span class="brand-name">Mortar &amp; Peel</span>
+        <span class="brand-sub">Culinary School</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a class="nav-link" href="index.html">Kitchen &amp; Scaler</a>
+      <a class="nav-link is-active" href="classes.html">Courses &amp; Tracks</a>
+      <a class="nav-link" href="enroll.html">Reserve a Bench</a>
+    </nav>
+    <div class="header-controls">
+      <div class="theme-switcher" role="group" aria-label="Color Theme">
+        <button type="button" class="theme-btn is-active" data-theme-choice="butcher" aria-pressed="true">Butcher</button>
+        <button type="button" class="theme-btn" data-theme-choice="castiron" aria-pressed="false">Cast Iron</button>
+        <button type="button" class="theme-btn" data-theme-choice="ceramic" aria-pressed="false">Ceramic</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggleBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <span class="brand-name">Mortar &amp; Peel</span>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close Menu">Close</button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile Links">
+      <a class="nav-link" href="index.html">Kitchen &amp; Scaler</a>
+      <a class="nav-link is-active" href="classes.html">Courses &amp; Tracks</a>
+      <a class="nav-link" href="enroll.html">Reserve a Bench</a>
+    </nav>
+    <div>
+      <span class="control-label" style="display:block;margin-bottom:8px;">Kitchen Palette</span>
+      <div class="pill-group">
+        <button type="button" class="theme-btn is-active" data-theme-choice="butcher" aria-pressed="true">Butcher</button>
+        <button type="button" class="theme-btn" data-theme-choice="castiron" aria-pressed="false">Cast Iron</button>
+        <button type="button" class="theme-btn" data-theme-choice="ceramic" aria-pressed="false">Ceramic</button>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-banner">
+  <div class="container">
+    <span class="eyebrow">Seasonal Workshop Catalog</span>
+    <h1>Courses &amp; Skill Tracks</h1>
+    <p class="section-lead">Filter single-session workshops by culinary discipline, experience level, and dietary adaptability, or build a custom three-class progression track below.</p>
+  </div>
+</section>
+
+<section class="section" id="courseExplorer">
+  <div class="container">
+    <div class="filter-strip">
+      <div class="filter-field">
+        <span class="control-label">Discipline Track</span>
+        <div class="filter-chips" role="group" aria-label="Filter by discipline">
+          <button type="button" class="chip-btn is-active" data-filter-track="all">All Tracks</button>
+          <button type="button" class="chip-btn" data-filter-track="pasta">Pasta &amp; Sauces</button>
+          <button type="button" class="chip-btn" data-filter-track="pastry">Pastry &amp; Bread</button>
+          <button type="button" class="chip-btn" data-filter-track="knife">Knife &amp; Fire</button>
+          <button type="button" class="chip-btn" data-filter-track="ferment">Fermentation</button>
+        </div>
+      </div>
+      <div class="filter-field">
+        <label class="control-label" for="filterLevelSelect">Skill Level</label>
+        <select class="select-input" id="filterLevelSelect">
+          <option value="all">All Skill Levels</option>
+          <option value="foundations">Foundations</option>
+          <option value="intermediate">Intermediate</option>
+          <option value="cheflab">Chef Lab</option>
+        </select>
+      </div>
+      <div class="filter-field">
+        <label class="control-label" for="filterDietSelect">Dietary Adaptability</label>
+        <select class="select-input" id="filterDietSelect">
+          <option value="all">All Menus</option>
+          <option value="veg">Vegetarian-Friendly</option>
+          <option value="gf">Gluten-Free Adaptable</option>
+        </select>
+      </div>
+    </div>
+
+    <div class="course-count-bar">
+      <span id="courseCountText">Showing 8 of 8 hands-on studio workshops</span>
+      <span>All ingredients, linen apron loan &amp; printed recipe packet included</span>
+    </div>
+
+    <div class="grid-2" id="courseGrid"></div>
+  </div>
+</section>
+
+<section class="section section-alt" id="curriculumPlanner">
+  <div class="container">
+    <div class="section-head">
+      <div>
+        <span class="eyebrow">Personalized Learning Path</span>
+        <h2>Skill &amp; Dietary Curriculum Planner</h2>
+        <p class="section-lead">Choose your current comfort level, kitchen dietary focus, and preferred schedule to generate a bundled three-class progression with 10% series tuition savings.</p>
+      </div>
+    </div>
+    <div class="planner-grid">
+      <div class="scaler-controls">
+        <div class="field-group">
+          <label class="control-label" for="plannerLevel">1. Current Kitchen Comfort</label>
+          <select class="select-input" id="plannerLevel">
+            <option value="home">Home Cook (Building core habits)</option>
+            <option value="confident">Confident Amateur (Refining timing &amp; dough)</option>
+            <option value="line">Chef Lab (Advanced reductions &amp; lamination)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="control-label" for="plannerDiet">2. Dietary Preference</label>
+          <select class="select-input" id="plannerDiet">
+            <option value="omnivore">Omnivore (Full seasonal larder)</option>
+            <option value="plant">Plant-Forward / Vegetarian</option>
+            <option value="gf">Gluten-Conscious (Dedicated prep)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="control-label" for="plannerCadence">3. Preferred Cadence</label>
+          <select class="select-input" id="plannerCadence">
+            <option value="weekend">Weekend Morning Benches (Sat/Sun)</option>
+            <option value="weeknight">Weeknight Evening Series (Thu 18:30)</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="planner-output" aria-live="polite">
+        <div>
+          <span class="badge badge-sage" style="margin-bottom:8px;">Recommended 3-Class Track</span>
+          <h3 id="plannerTrackName">Foundations Table Series (Omnivore)</h3>
+          <div class="ledger-meta" id="plannerTrackMeta" style="margin-top:4px;">8.5 hrs total hands-on · Save $34</div>
+        </div>
+        <div class="track-steps" id="plannerSteps"></div>
+        <p id="plannerKitNote" style="font-size:14px;color:var(--fg-muted);"></p>
+        <div class="card-footer" style="padding-top:12px;">
+          <div>
+            <span class="control-label" style="display:block;">Series Tuition</span>
+            <span class="price-tag" id="plannerPrice">$306</span>
+          </div>
+          <a class="btn btn-primary" id="plannerBookBtn" href="enroll.html?class=TRACK%3Ahome-omnivore">Book This 3-Class Track</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-name" style="margin-bottom:8px;">Mortar &amp; Peel Culinary School</div>
+        <p style="color:var(--fg-muted);max-width:44ch;">Hands-on seasonal cooking workshops, natural levain baking, and small-bench culinary craft taught by working chefs.</p>
+      </div>
+      <div>
+        <div class="control-label">School Pages</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Kitchen & Recipe Scaler</a></li>
+          <li><a href="classes.html">Courses & Curriculum Planner</a></li>
+          <li><a href="enroll.html">Reserve a Kitchen Bench</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="control-label">Studio Kitchen</div>
+        <p style="color:var(--fg-muted);margin-top:12px;">418 NW Alder Street, Suite 2B<br>Portland, OR 97209<br>Thu–Sun · 09:30 to 21:30<br>hello@mortarandpeel.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Mortar &amp; Peel Culinary School. All sample schedules and recipes are editable template content.</span>
+      <span>Built for desktop &amp; mobile kitchen benches</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>

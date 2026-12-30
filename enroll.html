@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="butcher">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Reserve a Kitchen Bench — Mortar &amp; Peel Culinary School</title>
+  <script>
+(function(){
+  try {
+    var t = localStorage.getItem('mp_theme');
+    if (t === 'butcher' || t === 'castiron' || t === 'ceramic') {
+      document.documentElement.setAttribute('data-theme', t);
+    }
+  } catch (e) {}
+})();
+</script>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Alegreya:ital,wght@0,500;0,600;0,700;1,500&family=Anonymous+Pro:wght@400;700&family=Cabin:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/styles.css">
+</head>
+<body>
+<div class="kitchen-ribbon">
+  <div class="container kitchen-ribbon-inner">
+    <span>MORTAR &amp; PEEL TEACHING KITCHEN · 418 ALDER ST, PORTLAND</span>
+    <span>SMALL-BENCH HANDS-ON CLASSES · MAX 10 COOKS PER SESSION</span>
+  </div>
+</div>
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand-mark" href="index.html">
+      <span class="brand-crest" aria-hidden="true">M&amp;P</span>
+      <span class="brand-text">
+        <span class="brand-name">Mortar &amp; Peel</span>
+        <span class="brand-sub">Culinary School</span>
+      </span>
+    </a>
+    <nav class="main-nav" aria-label="Primary Navigation">
+      <a class="nav-link" href="index.html">Kitchen &amp; Scaler</a>
+      <a class="nav-link" href="classes.html">Courses &amp; Tracks</a>
+      <a class="nav-link is-active" href="enroll.html">Reserve a Bench</a>
+    </nav>
+    <div class="header-controls">
+      <div class="theme-switcher" role="group" aria-label="Color Theme">
+        <button type="button" class="theme-btn is-active" data-theme-choice="butcher" aria-pressed="true">Butcher</button>
+        <button type="button" class="theme-btn" data-theme-choice="castiron" aria-pressed="false">Cast Iron</button>
+        <button type="button" class="theme-btn" data-theme-choice="ceramic" aria-pressed="false">Ceramic</button>
+      </div>
+      <button type="button" class="menu-toggle" id="menuToggleBtn" aria-expanded="false" aria-controls="mobileDrawer">Menu</button>
+    </div>
+  </div>
+</header>
+<div class="mobile-drawer" id="mobileDrawer" role="dialog" aria-modal="true" aria-label="Mobile Navigation">
+  <div class="drawer-panel">
+    <div class="drawer-header">
+      <span class="brand-name">Mortar &amp; Peel</span>
+      <button type="button" class="drawer-close" id="drawerCloseBtn" aria-label="Close Menu">Close</button>
+    </div>
+    <nav class="drawer-links" aria-label="Mobile Links">
+      <a class="nav-link" href="index.html">Kitchen &amp; Scaler</a>
+      <a class="nav-link" href="classes.html">Courses &amp; Tracks</a>
+      <a class="nav-link is-active" href="enroll.html">Reserve a Bench</a>
+    </nav>
+    <div>
+      <span class="control-label" style="display:block;margin-bottom:8px;">Kitchen Palette</span>
+      <div class="pill-group">
+        <button type="button" class="theme-btn is-active" data-theme-choice="butcher" aria-pressed="true">Butcher</button>
+        <button type="button" class="theme-btn" data-theme-choice="castiron" aria-pressed="false">Cast Iron</button>
+        <button type="button" class="theme-btn" data-theme-choice="ceramic" aria-pressed="false">Ceramic</button>
+      </div>
+    </div>
+  </div>
+</div>
+<main>
+<section class="page-banner">
+  <div class="container">
+    <span class="eyebrow">Bench Reservations</span>
+    <h1>Reserve Your Kitchen Station</h1>
+    <p class="section-lead">Hold an individual bench, book a partner pair, or reserve a private six-seat kitchen table. Any class or track chosen on the Courses page transfers here automatically.</p>
+  </div>
+</section>
+
+<section class="section">
+  <div class="container enroll-grid">
+    <form class="form-card" id="benchEnrollForm" novalidate>
+      <div>
+        <h2>Bench Booking Desk</h2>
+        <p style="color:var(--fg-muted);margin-top:4px;">Complete your reservation details below to generate an instant studio bench ticket.</p>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="enrollClassSelect">Workshop or 3-Class Track</label>
+        <select class="select-input" id="enrollClassSelect">
+          <optgroup label="Single Hands-On Workshops">
+            <option value="MP-101">MP-101 — Knife Mechanics &amp; Pan Sauces ($115)</option>
+            <option value="MP-104" selected>MP-104 — Hand-Rolled Emilia Pasta Workshop ($120)</option>
+            <option value="MP-201">MP-201 — Natural Levain &amp; High-Hydration Focaccia ($135)</option>
+            <option value="MP-208">MP-208 — Seasonal Lacto-Fermentation &amp; Koji Pantry ($105)</option>
+            <option value="MP-302">MP-302 — Cast-Iron Poultry, Duck &amp; Jus Reductions ($145)</option>
+            <option value="MP-309">MP-309 — Laminated Viennoiserie &amp; Tart Shells ($165)</option>
+            <option value="MP-315">MP-315 — Stuffed Pastas &amp; Slow Ragout Lab ($150)</option>
+            <option value="MP-402">MP-402 — Tasting Table: Ferments Over Open Flame ($155)</option>
+          </optgroup>
+          <optgroup label="Bundled 3-Class Progression Tracks (10% Off)">
+            <option value="TRACK:home-omnivore">3-Class Track — Foundations Table Series ($306)</option>
+            <option value="TRACK:home-plant">3-Class Track — Botanical Pantry &amp; Dough ($324)</option>
+            <option value="TRACK:home-gf">3-Class Track — Gluten-Conscious Knife &amp; Ferment ($328)</option>
+            <option value="TRACK:confident-omnivore">3-Class Track — Heat, Crumb &amp; Reduction ($387)</option>
+            <option value="TRACK:confident-plant">3-Class Track — Artisan Dough &amp; Flame Ferments ($396)</option>
+            <option value="TRACK:confident-gf">3-Class Track — Cast-Iron &amp; Open Flame GF ($364)</option>
+            <option value="TRACK:line-omnivore">3-Class Track — Chef Lab Intensive Mastery ($418)</option>
+            <option value="TRACK:line-plant">3-Class Track — Chef Lab Pastry, Pasta &amp; Ferment ($423)</option>
+            <option value="TRACK:line-gf">3-Class Track — Chef Lab Fire &amp; Fermentation ($373)</option>
+          </optgroup>
+        </select>
+      </div>
+
+      <div class="form-row-2">
+        <div class="field-group">
+          <label class="field-label" for="enrollSeatMode">Bench Seating Mode</label>
+          <select class="select-input" id="enrollSeatMode">
+            <option value="1">Single Bench (1 Seat)</option>
+            <option value="2">Partner Pair (2 Seats)</option>
+            <option value="6">Private Kitchen Table (6 Seats · 8% Off)</option>
+          </select>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="enrollSlotSelect">Preferred Session Window</label>
+          <select class="select-input" id="enrollSlotSelect">
+            <option value="Thu Evening · 18:30–21:30">Thu Evening · 18:30–21:30</option>
+            <option value="Sat Morning · 10:00–13:30">Sat Morning · 10:00–13:30</option>
+            <option value="Sun Afternoon · 14:00–17:30">Sun Afternoon · 14:00–17:30</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="form-row-2">
+        <div class="field-group">
+          <label class="field-label" for="enrollName">Lead Guest Full Name</label>
+          <input class="text-input" id="enrollName" type="text" placeholder="Clara Bennett" autocomplete="name">
+          <span class="field-error" id="errName" role="alert"></span>
+        </div>
+        <div class="field-group">
+          <label class="field-label" for="enrollEmail">Confirmation Email</label>
+          <input class="text-input" id="enrollEmail" type="email" placeholder="clara@example.com" autocomplete="email">
+          <span class="field-error" id="errEmail" role="alert"></span>
+        </div>
+      </div>
+
+      <div class="field-group">
+        <label class="field-label" for="enrollNotes">Allergies, Dietary Notes, or Left-Handed Knife Request</label>
+        <textarea class="textarea-input" id="enrollNotes" placeholder="Example: No tree nuts, prefer left-handed chef knife at bench."></textarea>
+      </div>
+
+      <div class="summary-strip">
+        <div>
+          <span class="control-label" style="display:block;">Estimated Studio Tuition</span>
+          <span id="enrollBreakdown" style="font-size:14px;color:var(--fg-muted);">MP-104 — Hand-Rolled Emilia Pasta Workshop · 1 Bench Seat</span>
+        </div>
+        <span class="price-tag" id="enrollTotalDisplay">$120</span>
+      </div>
+
+      <button type="submit" class="btn btn-primary" style="width:100%;">Confirm Bench Reservation</button>
+
+      <div class="ticket-box" id="enrollTicketBox" aria-live="polite">
+        <span class="ticket-code" id="enrollTicketCode">Confirmed Bench Ticket · MP-0000</span>
+        <p id="enrollTicketSummary" style="font-size:14px;"></p>
+      </div>
+    </form>
+
+    <aside style="display:flex;flex-direction:column;gap:20px;min-width:0;">
+      <div class="form-card">
+        <div style="display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;">
+          <h3>Station Readiness Checklist</h3>
+          <span class="badge badge-sage" id="prepStatusBadge">2 of 5 Bench Items Confirmed</span>
+        </div>
+        <p style="font-size:14px;color:var(--fg-muted);">Toggle any items below to attach preparation flags to your kitchen bench ticket.</p>
+        <label class="checklist-item">
+          <input type="checkbox" class="prep-check" data-prep-label="Closed-Toe Shoes Confirmed" checked>
+          <span><strong>Closed-toe kitchen footwear</strong><br><span style="font-size:13px;color:var(--fg-muted);">Required for hot oil and cast-iron benches.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="prep-check" data-prep-label="Studio Apron &amp; Towel Reserved" checked>
+          <span><strong>Borrow studio linen apron</strong><br><span style="font-size:13px;color:var(--fg-muted);">Freshly laundered apron waiting at your station.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="prep-check" data-prep-label="Dedicated Allergen-Free Board">
+          <span><strong>Dedicated allergen-free board</strong><br><span style="font-size:13px;color:var(--fg-muted);">Separate sanitized walnut board &amp; utensils.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="prep-check" data-prep-label="Take-Home Glass Jar / Tin">
+          <span><strong>Include take-home containers</strong><br><span style="font-size:13px;color:var(--fg-muted);">For leftover pasta, levain starter, or brine.</span></span>
+        </label>
+        <label class="checklist-item">
+          <input type="checkbox" class="prep-check" data-prep-label="Bringing Personal Chef Knife">
+          <span><strong>Bringing personal chef knife</strong><br><span style="font-size:13px;color:var(--fg-muted);">Optional; house Japanese steel knives provided.</span></span>
+        </label>
+      </div>
+
+      <div class="form-card">
+        <h3>Studio Policies &amp; Arrivals</h3>
+        <p style="font-size:14px;color:var(--fg-muted);">Doors open 15 minutes before class with warm herbal tisane and crusty bread. Rescheduling is complimentary up to 48 hours prior to your session window.</p>
+      </div>
+    </aside>
+  </div>
+</section>
+</main>
+<footer class="site-footer">
+  <div class="container">
+    <div class="footer-grid">
+      <div>
+        <div class="brand-name" style="margin-bottom:8px;">Mortar &amp; Peel Culinary School</div>
+        <p style="color:var(--fg-muted);max-width:44ch;">Hands-on seasonal cooking workshops, natural levain baking, and small-bench culinary craft taught by working chefs.</p>
+      </div>
+      <div>
+        <div class="control-label">School Pages</div>
+        <ul class="footer-links">
+          <li><a href="index.html">Kitchen & Recipe Scaler</a></li>
+          <li><a href="classes.html">Courses & Curriculum Planner</a></li>
+          <li><a href="enroll.html">Reserve a Kitchen Bench</a></li>
+        </ul>
+      </div>
+      <div>
+        <div class="control-label">Studio Kitchen</div>
+        <p style="color:var(--fg-muted);margin-top:12px;">418 NW Alder Street, Suite 2B<br>Portland, OR 97209<br>Thu–Sun · 09:30 to 21:30<br>hello@mortarandpeel.example</p>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>&copy; 2026 Mortar &amp; Peel Culinary School. All sample schedules and recipes are editable template content.</span>
+      <span>Built for desktop &amp; mobile kitchen benches</span>
+    </div>
+  </div>
+</footer>
+<script src="assets/app.js"></script>
+</body>
+</html>
